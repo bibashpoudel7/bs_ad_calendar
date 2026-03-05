@@ -1,0 +1,45 @@
+name: bs_ad_calendar
+description: >-
+  A fully customizable Nepali (Bikram Sambat) and Gregorian calendar widget for Flutter.
+  Dual calendar modes, AD ↔ BS date conversion, interactive monthly calendar, modal
+  date pickers, dual locale (English/Nepali), and customizable dual date display.
+  Zero extra dependencies — Flutter SDK only.
+version: 1.0.1
+homepage: https://github.com/bibashpoudel7/bs_ad_calendar
+repository: https://github.com/bibashpoudel7/bs_ad_calendar
+issue_tracker: https://github.com/bibashpoudel7/bs_ad_calendar/issues
+documentation: https://github.com/bibashpoudel7/bs_ad_calendar#readme
+
+# Test app repository for live demo
+# https://github.com/bibashpoudel7/calendar_test_app
+
+# Author
+# Bibash Poudel — Sr. Full Stack Developer
+# pdlbibash77@gmail.com
+
+topics:
+  - calendar
+  - nepali
+  - bikram-sambat
+  - date-picker
+  - date-conversion
+
+screenshots:
+  - description: 'Nepali Calendar Widget with date selection'
+    path: demo/Screen Recording 2026-03-03 at 20.12.37.mov
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

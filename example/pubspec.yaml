@@ -1,0 +1,17 @@
+name: bs_ad_calendar_example
+description: Example app demonstrating the bs_ad_calendar package.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  bs_ad_calendar:
+    path: ../
+
+flutter:
+  uses-material-design: true
